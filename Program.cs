@@ -6,7 +6,8 @@ namespace JT001
   {
      static void Main()
      {
-         Console.WriteLine("Hello GitHub from Mac mini in 2026!");
+         Console.WriteLine("Hello GitHub");
+         Console.WriteLine("This is my first Git daily workflow on MacOS.");
      }
    }
 }
