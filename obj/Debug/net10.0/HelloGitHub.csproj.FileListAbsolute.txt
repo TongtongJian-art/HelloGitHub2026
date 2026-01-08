@@ -1,0 +1,14 @@
+/Users/jiantong/Desktop/CSProjects/HelloGitHub/bin/Debug/net10.0/HelloGitHub
+/Users/jiantong/Desktop/CSProjects/HelloGitHub/bin/Debug/net10.0/HelloGitHub.deps.json
+/Users/jiantong/Desktop/CSProjects/HelloGitHub/bin/Debug/net10.0/HelloGitHub.runtimeconfig.json
+/Users/jiantong/Desktop/CSProjects/HelloGitHub/bin/Debug/net10.0/HelloGitHub.dll
+/Users/jiantong/Desktop/CSProjects/HelloGitHub/bin/Debug/net10.0/HelloGitHub.pdb
+/Users/jiantong/Desktop/CSProjects/HelloGitHub/obj/Debug/net10.0/HelloGitHub.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jiantong/Desktop/CSProjects/HelloGitHub/obj/Debug/net10.0/HelloGitHub.AssemblyInfoInputs.cache
+/Users/jiantong/Desktop/CSProjects/HelloGitHub/obj/Debug/net10.0/HelloGitHub.AssemblyInfo.cs
+/Users/jiantong/Desktop/CSProjects/HelloGitHub/obj/Debug/net10.0/HelloGitHub.csproj.CoreCompileInputs.cache
+/Users/jiantong/Desktop/CSProjects/HelloGitHub/obj/Debug/net10.0/HelloGitHub.dll
+/Users/jiantong/Desktop/CSProjects/HelloGitHub/obj/Debug/net10.0/refint/HelloGitHub.dll
+/Users/jiantong/Desktop/CSProjects/HelloGitHub/obj/Debug/net10.0/HelloGitHub.pdb
+/Users/jiantong/Desktop/CSProjects/HelloGitHub/obj/Debug/net10.0/HelloGitHub.genruntimeconfig.cache
+/Users/jiantong/Desktop/CSProjects/HelloGitHub/obj/Debug/net10.0/ref/HelloGitHub.dll
